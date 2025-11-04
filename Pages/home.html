@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="../icons/fontawesome-free-7.0.0-web/css/all.min.css"
+    />
+    <!-- Css file  -->
+    <link rel="stylesheet" href="../Css/home.css" />
+    <link rel="stylesheet" href="../Css/common.css" />
+  </head>
+  <body>
+    <div id="home"></div>
+    <!-- Start Navbar -->
+    <nav>
+      <a href="./home.html">Hones</a>
+      <ul>
+        <li><a class="navAnchor" href="./home.html">Home</a></li>
+        <li><a class="navAnchor" href="./products.html">Products</a></li>
+        <li><a class="navAnchor" href="./home.html#categories">Categories</a></li>
+      </ul>
+      <div class="icons">
+        <div class="myCart">
+          <a href="./cart.html"> <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+        </div>
+        <div>
+          <i class="fa-solid fa-user"></i>
+          <div id="login-popup" class="login">
+            <a href="./login.html"> Sign In </a>
+            <a href="./Register.html"> Create Account</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- End Navbar -->
+    <!-- Start Landing -->
+    <div class="landing">
+      <div class="landing-content">
+        <div class="left">
+          <div class="words">
+            <span>In The Spotlight</span>
+            <h1 class="heading"></h1>
+            <p>Professional over-ear headphones with exceptional sound clarity</p>
+          </div>
+          <button class="btn" onclick="window.location.href='./products.html'">Shop now</button>
+        </div>
+        <div class="right">
+          <img src="../Images/hero-1.webp" alt="airburds" />
+        </div>
+      </div>
+    </div>
+    <!-- End landing -->
+    <!-- Start Category -->
+    <div id="categories"></div>
+    <section>
+      <div class="sec-title">
+        <h2>Categories</h2>
+        <p>
+          Explore our collection of premium headphones designed for every
+          listening experience
+        </p>
+      </div>
+      <div class="categories-container">
+        <div class="card">
+          <h3>Over ear</h3>
+          <span>12 product</span>
+          <button onclick = "handleSorting('over-ear')" class="btn">Shop Now</button>
+          <img src="../Images/headphone-1.webp" alt="" />
+        </div>
+        <div class="card">
+          <h3>In ear</h3>
+          <span>12 product</span>
+          <button onclick = "handleSorting('in-ear')" class="btn">Shop Now</button>
+          <img src="../Images/airburds-2.webp" alt="" />
+        </div>
+        <!-- <div class="card">
+          <h3>Over ear</h3>
+          <span>12 product</span>
+          <button class="btn">Shop Now</button>
+          <img src="../Images/headphone-3.webp" alt="" />
+        </div> -->
+      </div>
+    </section>
+    <!-- End Category -->
+    <!-- Start Products -->
+    <div id="products"></div>
+    <section>
+      <div class="sec-title">
+        <h2>Popular Products</h2>
+        <p>
+          Our best-selling headphones loved by audiophiles and casual listeners
+          alike
+        </p>
+      </div>
+      <div class="products-container">
+        <div class="products"></div>
+        <button class="all-products-btn" onclick="window.location.href='./products.html'">View All Products</button>
+        <!-- <div class="card">
+          <img src="./images/img-1.webp" alt="" />
+          <h4>Timelix Pro Studio</h4>
+          <div>
+            <span>300.45$</span>
+            <button>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+        </div> -->
+        <!-- <div class="card">
+          <img src="./images/img-1.webp" alt="" />
+          <h4>Timelix Pro Studio</h4>
+          <div>
+            <span>300.45$</span>
+            <button>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+        </div> -->
+        <!-- <div class="card">
+          <img src="./images/img-1.webp" alt="" />
+          <h4>Timelix Pro Studio</h4>
+          <div>
+            <span>300.45$</span>
+            <button>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+        </div> -->
+        <!-- <div class="card">
+          <img src="./images/img-1.webp" alt="" />
+          <h4>Timelix Pro Studio</h4>
+          <div>
+            <span>300.45$</span>
+            <button>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+        </div> -->
+      </div>
+    </section>
+    <!-- End Products -->
+    <!-- Start Footer -->
+    <footer>
+      <a href="./home.html">Hones</a>
+      <ul>
+        <li><a href="./home.html">Home</a></li>
+        <li><a href="./home.html#categories">Categories</a></li>
+        <li><a href="./products.html">Products</a></li>
+      </ul>
+      <ol>
+        <li>
+          <a href="#"> <i class="fa-brands fa-linkedin-in"></i></a>
+        </li>
+        <li>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </li>
+      </ol>
+    </footer>
+    <!-- End Footer -->
+    <script src="../Js/home.js"></script>
+    <script src="../Js/common.js"></script>
+  </body>
+</html>

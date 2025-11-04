@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+  <link
+  rel="stylesheet"
+  href="../icons/fontawesome-free-7.0.0-web/css/all.min.css"
+  />
+  <link rel="stylesheet" href="../Css/prodductDetails.css">
+  <link rel="stylesheet" href="../Css/common.css">
+</head>
+<body>
+  <!-- Start Navbar -->
+  <nav>
+    <a href="./home.html">Hones</a>
+    <ul>
+      <li><a class="navAnchor" href="./home.html">Home</a></li>
+      <li><a class="navAnchor" href="./products.html">Products</a></li>
+      <li><a class="navAnchor" href="./home.html#categories">Categories</a></li>
+    </ul>
+    <div class="icons">
+      <div class="myCart">
+        <a href="./cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+      </div>
+      <div>
+        <i class="fa-solid fa-user"></i>
+        <div class="login">
+          <a href="./Register.html"> Sign Up </a>
+          <a href="./login.html"> Sign In </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- End Navbar -->
+  <main class="container">
+    <section class="top">
+      <section class="left">
+        <img id="product_image" src="../Images/hero-1.webp" alt="headphone">
+      </section>
+      <section class="right">
+        <h1 id="p_name" class="p-name">Headphone Hero one</h1>
+        <p id="p_price" class="p-price">799 EGP</p>
+        <p id="p_desc" class="p-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, nihil fugiat id aspernatur neque incidunt velit odio illo maiores, consequatur accusamus dignissimos! Repellendus praesentium consequuntur dicta saepe soluta sunt cumque?</p>
+        <div class="quantity">
+          <p>Quantity :</p>
+          <select name="quantity" id="p_quantity" class="p_quantity">
+            <option selected value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </div>
+        <button id="add-to-cart" class="add-btn" >ADD TO CART</button>
+        <div class="infos">
+          <div class="row" id="row">
+            <span class="heading">
+              <h4>Attachments</h4>
+              <button id="plus"><i class="fa-solid fa-plus"></i></button>
+            </span>
+            <div class="more" id="more">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quod voluptas magnam, est maxime sunt consequatur sit ducimus sed, quidem expedita iure ex nihil. Explicabo nihil id aperiam aliquid necessitatibus?</p>
+            </div>
+          </div>
+          <div class="row" id="row">
+            <span class="heading">
+              <h4>Benefits & How to use</h4>
+              <button id="plus"><i class="fa-solid fa-plus"></i></button>
+            </span>
+            <div class="more" id="more">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quod voluptas magnam, est maxime sunt consequatur sit ducimus sed, quidem expedita iure ex nihil. Explicabo nihil id aperiam aliquid necessitatibus?</p>
+            </div>
+          </div>
+          <div class="row" id="row">
+            <span class="heading">
+              <h4>Watch video </h4>
+              <button id="plus"><i class="fa-solid fa-plus"></i></button>
+            </span>
+            <div class="more" id="more">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quod voluptas magnam, est maxime sunt consequatur sit ducimus sed, quidem expedita iure ex nihil. Explicabo nihil id aperiam aliquid necessitatibus?</p>
+            </div>
+          </div>
+          <div class="row" id="row">
+            <span class="heading">
+              <h4>Terms & Conditions</h4>
+              <button id="plus"><i class="fa-solid fa-plus"></i></button>
+            </span>
+            <div class="more" id="more">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quod voluptas magnam, est maxime sunt consequatur sit ducimus sed, quidem expedita iure ex nihil. Explicabo nihil id aperiam aliquid necessitatibus?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <section class="bottom">
+      <div class="heading">
+        <h1>Discover More</h1>
+        <p>Our best-selling headphones loved by audiophiles and casual listeners alike</p>
+      </div>
+      <div id="discover-more" class="discover-more">
+        <div id="all-products" class="all-products"></div>
+        <button class="all-products-btn">
+          <a href="./products.html">View All Products</a>
+        </button>
+      </div>
+    </section>
+  </main>
+  <!-- Start Footer -->
+  <footer>
+    <a href="./home.html">Hones</a>
+    <ul>
+      <li><a href="./home.html">Home</a></li>
+      <li><a href="./home.html#categories">Categories</a></li>
+      <li><a href="./products.html">Products</a></li>
+    </ul>
+    <ol>
+      <li>
+        <a href="#"> <i class="fa-brands fa-linkedin-in"></i></a>
+      </li>
+      <li>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </li>
+    </ol>
+  </footer>
+  <!-- End Footer -->
+  <script src="../Js/prodductDetails.js"></script>
+  <script src="../Js/common.js"></script>
+</body>
+</html>

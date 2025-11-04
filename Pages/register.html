@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../Css/login&register.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Register</h2>
+        <form id="registerForm">
+            <input type="text" id="regUser" placeholder="Full name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="regPass" placeholder="Password" required>
+            <input type="password" id="regPassConfirm" placeholder="Confirm Password">
+
+            <div class="terms-container">
+                <input type="checkbox" id="terms">
+                <label for="terms">I agree to the terms & conditions</label>
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+        <div id="msg"></div>
+        <p style="text-align:center;">Already have an account? <a href="login.html">Login</a></p>
+    </div>
+
+   <script>
+    document.getElementById("registerForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        let user = document.getElementById("regUser").value;
+        let email = document.getElementById("email").value.trim();
+        let pass = document.getElementById("regPass").value.trim();
+        let confirmPass = document.getElementById("regPassConfirm").value.trim();
+        let terms = document.getElementById("terms").checked;
+        let msg = document.getElementById("msg");
+        let name_reg = /^[a-zA-Z]{3,}(\s[a-zA-Z]{3,})+$/;
+
+        if(!name_reg.test(user)) {
+        msg.textContent = "Write Full name in right format";
+        msg.className = "error";
+        return;
+        }
+
+        if (pass.length < 8) {
+            msg.textContent = "Password must be at least 8 characters.";
+            msg.className = "error";
+            return;
+        }
+
+        if (pass !== confirmPass) {
+            msg.textContent = "Passwords do not match.";
+            msg.className = "error";
+            return;
+        }
+
+        if (!terms) {
+            msg.textContent = "You must agree to the terms.";
+            msg.className = "error";
+            return;
+        }
+
+        // لو مفيش users قبل كده نبدأ Array فاضية
+        let users = JSON.parse(localStorage.getItem("users")) || [];
+
+        // التأكد إن اليوزر مش موجود قبل كده
+        let exists = users.some(u => u.email === email);
+        if (exists) {
+            msg.textContent = "Username already exists!";
+            msg.className = "error";
+            return;
+        }
+
+        // إضافة المستخدم الجديد للـ array
+        users.push({ fullname: user, email: email, password: pass });
+
+        // تخزينهم في localStorage
+        localStorage.setItem("users", JSON.stringify(users));
+
+        msg.textContent = "Registration successful! Redirecting to login...";
+        msg.className = "success";
+
+        setTimeout(() => {
+            window.location.href = "login.html";
+        }, 2000);
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Sonic Beats Pro X",
+    "price": 799,
+    "currency": "EGP",
+    "category": "over-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-3/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 2,
+    "name": "Air Pulse Lite",
+    "price": 450,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-2/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 3,
+    "name": "Bass Buds Mini",
+    "price": 350,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-8/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 4,
+    "name": "Studio Master 5000",
+    "price": 1299,
+    "currency": "EGP",
+    "category": "over-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-5/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 5,
+    "name": "Noise Guard Ultra",
+    "price": 899,
+    "currency": "EGP",
+    "category": "over-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-1/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 6,
+    "name": "Sport Flex Wireless",
+    "price": 550,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-6/img-2.webp?height=500&width=500"
+  },
+  {
+    "id": 7,
+    "name": "Audio King Premium",
+    "price": 999,
+    "currency": "EGP",
+    "category": "over-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-7/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 8,
+    "name": "Tiny Tunes Pro",
+    "price": 400,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description" : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-4/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 9,
+    "name": "Sound Core Nano",
+    "price": 420,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-2/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 10,
+    "name": "Bass Beats Over-Ear Pro",
+    "price": 550,
+    "currency": "EGP",
+    "category": "over-ear",
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-3/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 11,
+    "name": "Aero Fit Mini",
+    "price": 380,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-6/img-2.webp?height=500&width=500"
+  },
+  {
+    "id": 12,
+    "name": "Titan Sound X7",
+    "price": 600,
+    "currency": "EGP",
+    "category": "over-ear",
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-5/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 13,
+    "name": "Sonic Pods Lite",
+    "price": 400,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-1/img-1.webp?height=500&width=500"
+  },
+  {
+    "id": 14,
+    "name": "Air Vibe 2",
+    "price": 470,
+    "currency": "EGP",
+    "category": "in-ear",
+    "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus exercitationem quas expedita ad eaque enim esse dolorum, doloremque adipisci reprehenderit! Sequi fugit aliquam numquam nihil sint amet cum aspernatur tenetur.",
+    "imgSource": "https://timelix-templates.vercel.app/images/home-page-2/products/p-2/img-1.webp?height=500&width=500"
+  }
+]

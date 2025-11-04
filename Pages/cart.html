@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart</title>
+  <link
+  rel="stylesheet"
+  href="../icons/fontawesome-free-7.0.0-web/css/all.min.css"
+  />
+  <link rel="stylesheet" href="../Css/common.css">
+  <link rel="stylesheet" href="../Css/cart.css">
+</head>
+<body>
+  <!-- Start Navbar -->
+  <nav>
+    <a href="./home.html">Hones</a>
+    <ul>
+      <li><a class="navAnchor" href="./home.html">Home</a></li>
+      <li><a class="navAnchor" href="./products.html">Products</a></li>
+      <li><a class="navAnchor" href="./home.html#categories">Categories</a></li>
+    </ul>
+    <div class="icons">
+      <div class="myCart">
+        <a href="./cart.html"> <i class="fa-solid fa-cart-shopping"></i>
+        <span>0</span></a>
+      </div>
+      <div>
+        <i class="fa-solid fa-user"></i>
+        <div class="login">
+          <a href="./Register.html"> Sign Up </a>
+          <a href="./login.html"> Sign In </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- End Navbar -->
+  <div class="cart-container">
+    <h1>My Shopping Cart</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Category</th>
+          <th>Quantity</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="cart-body">
+      </tbody>
+    </table>
+    <div class="summary" id="cart-summary">
+    </div>
+    <div class="actions">
+      <button class="back">Back to Shop</button>
+      <button class="checkout">Checkout</button>
+    </div>
+  </div>
+  <!-- Start Footer -->
+  <footer>
+    <a href="./home.html">Hones</a>
+    <ul>
+      <li><a href="./home.html">Home</a></li>
+      <li><a href="./home.html#categories">Categories</a></li>
+      <li><a href="./products.html">Products</a></li>
+    </ul>
+    <ol>
+      <li>
+        <a href="#"> <i class="fa-brands fa-linkedin-in"></i></a>
+      </li>
+      <li>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </li>
+    </ol>
+  </footer>
+  <!-- End Footer -->
+  <script src="../Js/cart.js"></script>
+</body>
+</html>

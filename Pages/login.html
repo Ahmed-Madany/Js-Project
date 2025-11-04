@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../Css/login&register.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <input type="email" id="loginUser" placeholder="Email">
+        <input type="password" id="loginPass" placeholder="Password">
+        <button onclick="loginUser()">Login</button>
+        <div id="msg"></div>
+        <p style="text-align:center;">Don't have an account? <a href="register.html">Register</a></p>
+    </div>
+
+   <script>
+    function loginUser() {
+        let user = document.getElementById("loginUser").value.trim();
+        let pass = document.getElementById("loginPass").value.trim();
+        let msg = document.getElementById("msg");
+
+        if (!user || !pass) {
+            msg.textContent = "Please fill all fields.";
+            msg.className = "error";
+            return;
+        }
+
+        // جلب كل المستخدمين من localStorage
+        let users = JSON.parse(localStorage.getItem("users")) || [];
+
+        // البحث عن المستخدم
+        let found = users.find(u => u.email === user && u.password === pass);
+
+        if (found) {
+            msg.textContent = "Login successful!";
+            msg.className = "success";
+            localStorage.setItem("isLogin",true)
+            localStorage.setItem("user_data",JSON.stringify(found))
+            setTimeout(() => {
+                window.location.href = "./home.html";
+            }, 1000);
+        } else {
+            msg.textContent = "Invalid email or password.";
+            msg.className = "error";
+        }
+    }
+</script>
+
+</body>
+</html>
